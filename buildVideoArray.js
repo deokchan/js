@@ -1,5 +1,5 @@
 ﻿// ▼ 본인 값으로 교체
-const API_KEY = 'AIzaSyBuKlh-kZ6_WqKdU4OELIdg95c7-Qnkx5w';
+const API_KEY = 'AIzaSyCKTRn0ohjmll68wkNeFzvlKSq_FINPzss';    // AIzaSyBuKlh-kZ6_WqKdU4OELIdg95c7-Qnkx5w
 // const PLAYLIST_ID = 'PL7xRxNWQmJdeqYzM2yEZstH5KGUQIZ9zS';
 
 // 재생 순서대로의 영상 정보 배열
